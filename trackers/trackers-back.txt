@@ -1533,6 +1533,7 @@ udp://216.110.169.204/announce
 udp://217.156.123.49:1337/announce
 udp://217.30.10.77:6969/announce
 udp://217.60.21.180:6969/announce
+udp://217.60.21.96:6969/announce
 udp://220.200.35.40:2710/announce
 udp://220.200.35.40:6969/announce
 udp://220.250.51.200:6969/announce
