@@ -109,6 +109,7 @@ feoprest.info.
 fibacloud.com.
 fiberlinkcc.com.
 fineproxy.org.
+flashwisp.com.ng.
 flowerproxy.com.
 fly-group.ru.
 frostyhosting.
@@ -342,6 +343,7 @@ vpsdedicated.net.
 vpsvault.host.
 webwiresolutions.com.
 whitelabel.sh.
+wilamarta.com.
 wirelesscuracao.com.
 xdeer.com.
 xeniahosting.com.
