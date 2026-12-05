@@ -139,6 +139,7 @@ http://172.245.168.134/announce
 http://173.254.204.71:1096/announce
 http://177.112.215.133:6969/announce
 http://177.112.215.160:6969/announce
+http://177.112.215.226:6969/announce
 http://177.112.215.99:6969/announce
 http://177.139.44.203:6969/announce
 http://177.139.44.78:6969/announce
@@ -1258,6 +1259,7 @@ https://trackme.theom.nz/announce
 https://trakx.herokuapp.com/announce
 https://ttk.pp.ua/announce
 https://ttracker.just-h.party/announce
+https://tycho.sytes.net/announce
 https://voxhost.fr/announce
 https://w.wwwww.wtf/announce
 https://wolf.parrot.run/announce
@@ -1355,6 +1357,7 @@ udp://176.31.250.174:6969/announce
 udp://176.99.7.59:6969/announce
 udp://177.112.215.133:6969/announce
 udp://177.112.215.160:6969/announce
+udp://177.112.215.226:6969/announce
 udp://177.112.215.99:6969/announce
 udp://177.139.44.203:6969/announce
 udp://177.139.46.160:6969/announce
@@ -2000,6 +2003,7 @@ udp://tracker.edkj.club:6969/announce
 udp://tracker.evergarden.uk:1914/announce
 udp://tracker.ex.ua/announce
 udp://tracker.farted.net:6969/announce
+udp://tracker.fastpeer.top:6969/announce
 udp://tracker.filemail.com:6969/announce
 udp://tracker.filetracker.pl:8089/announce
 udp://tracker.flashtorrents.org:6969/announce
