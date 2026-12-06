@@ -250,6 +250,7 @@ http://189.79.13.198:6969/announce
 http://190.22.34.84:1337/announce
 http://190.22.49.98:1337/announce
 http://190.22.55.78:1337/announce
+http://190.22.59.205:1337/announce
 http://191.23.62.111:6969/announce
 http://191.23.62.139:6969/announce
 http://191.23.71.131:6969/announce
@@ -737,6 +738,7 @@ http://sigmatracker.i2p/a
 http://siwserver.duckdns.org:9900/announce
 http://smurfsoft.com:6969/announce
 http://speedtest.iperson.xyz:6969/announce
+http://static.nyap2p.com:8080/announce
 http://sukebei.tracker.wf:8888/announce
 http://supertracker.cc.cd/announce
 http://t-backup.213891.xyz/announce
@@ -1462,6 +1464,7 @@ udp://189.79.13.198:6969/announce
 udp://190.22.34.84:1337/announce
 udp://190.22.49.98:1337/announce
 udp://190.22.55.78:1337/announce
+udp://190.22.59.205:1337/announce
 udp://191.101.229.236:1337/announce
 udp://191.23.62.111:6969/announce
 udp://191.23.62.139:6969/announce
